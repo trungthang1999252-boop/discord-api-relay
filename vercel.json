@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/health",
+      "destination": "/api/discord"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api/discord?__path=:path*"
+    }
+  ]
+}
